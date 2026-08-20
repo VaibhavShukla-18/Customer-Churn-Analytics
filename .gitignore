@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs & temporary files
+*.log
+*.tmp
+
+# Environment / secrets
+.env
+*.env
+
+# Generated model files
+*.joblib
+*.pkl
+
+# Processed data
+data/processed/
+
+# Streamlit secrets
+.streamlit/secrets.toml
